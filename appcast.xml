@@ -5,22 +5,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Ogma Clips</title>
         <sparkle:bundleIdentifier>com.ogmaclips.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.4.1</title>
-            <pubDate>Thu, 24 Dec 2026 23:31:12 +0200</pubDate>
-            <sparkle:version>123</sparkle:version>
-            <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
+            <title>0.4.2</title>
+            <pubDate>Fri, 25 Dec 2026 00:47:07 +0200</pubDate>
+            <sparkle:version>124</sparkle:version>
+            <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### What’s new in 0.4.1
+            <description sparkle:format="markdown"><![CDATA[### What’s new in 0.4.2
 
-- **New projects open right away.** Fixed an error that showed “Something went wrong” on a new project until its first clips were ready.
-- **Episode autopilot.** Go from a recording to checked transcript, clips, posts, carousels, covers, a trailer and a draft week. Click Autopilot in a project, or choose Create on autopilot for a new video.
-- **You approve every post.** Nothing is posted by itself and nothing is bought on fal.ai. Work you already have stays as it is.
+- **Autopilot has its own page.** Open it in the top menu to see every episode, what is running and which posts wait for you.
+- **Watch your draft week.** Click the picture of a clip, carousel or trailer to open it large before you approve it.
+- **Trailers render in the installed app.** Rendering a trailer or changing its release date failed in earlier downloads.
+- **Trailer captions stay whole.** Long captions could be cut off when the 9:16 trailer zoomed in.
+- **Edit and Open trailer work from the plan.** They now open the clip and the trailer.
 ]]></description>
-            <enclosure url="https://github.com/Morganxxx/ogma-clips-releases/releases/download/v0.4.1/Ogma-Clips-0.4.1.dmg" length="123301275" type="application/octet-stream" sparkle:edSignature="qFTEXOhs65S+s87OuSsKousmGkkVtDjUMeaJ+voWEd+iF0YnkzBJr1WOC/JoSlyETf15ewijkQ9GuPN3GdF6Aw=="></enclosure>
+            <enclosure url="https://github.com/Morganxxx/ogma-clips-releases/releases/download/v0.4.2/Ogma-Clips-0.4.2.dmg" length="123324952" type="application/octet-stream" sparkle:edSignature="h6/+y1g6m3CzcL2Ov87EgKQnhl67vpsz2lckaIA9VAcDpVKhgY/p2NO7vP4MOw8c5gjkv1USCwIBN/30qWBWDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: /ADAfTk8BtcE33Eyshkskry+BRXGGCfd8jQyoYts9R6pDnqrtIGBlRiQUzjSLTLoNgSqdjTKxlOFSezFmv9jBg==
-length: 1800
+edSignature: d6HH7OUN6MKEc/6daC2pcd73uItM4lsGgEpUFrBipOs2Y7ArBtLOvXS97Igu3zd/sQzoMX2EOP6QTpBJF3TtBw==
+length: 1877
 -->
