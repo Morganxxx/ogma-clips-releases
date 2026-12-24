@@ -1,0 +1,28 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Ogma Clips</title>
+        <sparkle:bundleIdentifier>com.ogmaclips.mac</sparkle:bundleIdentifier>
+        <item>
+            <title>0.4.0</title>
+            <pubDate>Thu, 24 Dec 2026 19:16:10 +0200</pubDate>
+            <sparkle:version>122</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[### What’s new in 0.4.0
+
+- **Update from inside the app.** Ogma Clips checks once a day. Click Install Update and it reopens on the new version. If a render is running, the update waits for it.
+- **Check your transcript.** Ogma finds misheard words, listens to those sentences again and suggests fixes. Play the original, then accept, edit or keep it.
+- **Photo carousels.** Turn a clip into slides made from its own frames, with short words on top. Choose from three hooks and change any slide in seconds.
+- **Long clips render again.** Clips with many automatic zooms or camera changes could stop with an error.
+- **Carousel slides can be changed** when the title has letters like ș and ț on an external drive.
+]]></description>
+            <enclosure url="https://github.com/Morganxxx/ogma-clips-releases/releases/download/v0.4.0/Ogma-Clips-0.4.0.dmg" length="123294138" type="application/octet-stream" sparkle:edSignature="/7tGkSRDFJI94voaN4WFZbG3EMcQb/yO7HOEDP0YbKliU/Hzv1Dt3VPn3PtHLVOVy+lQSblh9T7qDxMPqP71BA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: cyLCe7X6URUih3/RKTd0YkWi5w/WYKyuuMvVap2Tt9tbDWGaQgquTdEAjdaf7drnOAHeWqUofDOi4uPctmKJBw==
+length: 2014
+-->
