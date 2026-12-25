@@ -5,24 +5,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Ogma Clips</title>
         <sparkle:bundleIdentifier>com.ogmaclips.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.4.5</title>
-            <pubDate>Fri, 25 Dec 2026 03:40:06 +0200</pubDate>
-            <sparkle:version>127</sparkle:version>
-            <sparkle:shortVersionString>0.4.5</sparkle:shortVersionString>
+            <title>0.4.6</title>
+            <pubDate>Fri, 25 Dec 2026 04:16:51 +0200</pubDate>
+            <sparkle:version>128</sparkle:version>
+            <sparkle:shortVersionString>0.4.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### What’s new in 0.4.5
+            <description sparkle:format="markdown"><![CDATA[### What’s new in 0.4.6
 
-- **A simpler episode page.** Clips, Posts and Publish replace the four numbered tabs. Show all clips, the ones you kept, or the ones to fix.
-- **One check result per clip.** Each clip says Ready, Not checked, or how many things to fix. Click it to fix them or leave them as they are.
-- **Check all clips.** One button checks picture and sound for every clip, free and on your Mac. The word check and editorial score open from the same place.
-- **The rest when you need it.** Each clip has Keep, Edit and a … menu. Episode settings and More hold everything else.
-- **Fewer false alarms.** Post captions no longer mark a finished clip as out of date, and your outro no longer counts as a black picture or silence.
+- **Carry on where you left off.** If you left a clip without saving, Ogma asks in plain words whether to carry on or drop your changes.
+- **Fewer repeated renders.** Asking for the same clip again while it waits its turn no longer adds a second render.
+- **Fewer false failures.** A render replaced by a newer one of the same clip is no longer reported as failed.
 ]]></description>
-            <enclosure url="https://github.com/Morganxxx/ogma-clips-releases/releases/download/v0.4.5/Ogma-Clips-0.4.5.dmg" length="123451058" type="application/octet-stream" sparkle:edSignature="k8Ku/bNs5tULFivhWunmKCpZjLlHOhTcqq6+MrjbVnuF1eS3ekJzKz1a0cJEdpuWnlrBUNRusiYWonaoDFUXCQ=="></enclosure>
+            <enclosure url="https://github.com/Morganxxx/ogma-clips-releases/releases/download/v0.4.6/Ogma-Clips-0.4.6.dmg" length="123450322" type="application/octet-stream" sparkle:edSignature="C/PBtkVHBCjMqVUQd+UGgZoNpIMwpOzdGmMYp24XzElecHqkof8aPJmi/W3e4+3xQ6VHlTOKOUyX2aC7h0L2Cg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ffc1Qc5EhR/B1vRD9N1Y4l5FgREcaslWORxLvOOUJ5kDzibPGSLpovSRBB6jxl6B9pBPHgd9dKk6b7jTLK4fDQ==
-length: 2039
+edSignature: 6uxYKbw7iSHepO0eWQ3wzPig7W0uu6KK1R5cvTaMge9H7cFoKXsq6CydXFVB2OUpC1/DdqZi29qWLwJyUIbMAQ==
+length: 1689
 -->
