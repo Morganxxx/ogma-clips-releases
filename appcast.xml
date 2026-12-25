@@ -5,24 +5,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Ogma Clips</title>
         <sparkle:bundleIdentifier>com.ogmaclips.mac</sparkle:bundleIdentifier>
         <item>
-            <title>0.4.2</title>
-            <pubDate>Fri, 25 Dec 2026 00:47:07 +0200</pubDate>
-            <sparkle:version>124</sparkle:version>
-            <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
+            <title>0.4.3</title>
+            <pubDate>Fri, 25 Dec 2026 00:56:50 +0200</pubDate>
+            <sparkle:version>125</sparkle:version>
+            <sparkle:shortVersionString>0.4.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### What’s new in 0.4.2
+            <description sparkle:format="markdown"><![CDATA[### What’s new in 0.4.3
 
-- **Autopilot has its own page.** Open it in the top menu to see every episode, what is running and which posts wait for you.
-- **Watch your draft week.** Click the picture of a clip, carousel or trailer to open it large before you approve it.
-- **Trailers render in the installed app.** Rendering a trailer or changing its release date failed in earlier downloads.
-- **Trailer captions stay whole.** Long captions could be cut off when the 9:16 trailer zoomed in.
-- **Edit and Open trailer work from the plan.** They now open the clip and the trailer.
+- **Podcast MP3 works in the downloaded app.** Make the MP3 of a full episode, with its cover and chapters. It failed in earlier downloads.
 ]]></description>
-            <enclosure url="https://github.com/Morganxxx/ogma-clips-releases/releases/download/v0.4.2/Ogma-Clips-0.4.2.dmg" length="123324952" type="application/octet-stream" sparkle:edSignature="h6/+y1g6m3CzcL2Ov87EgKQnhl67vpsz2lckaIA9VAcDpVKhgY/p2NO7vP4MOw8c5gjkv1USCwIBN/30qWBWDQ=="></enclosure>
+            <enclosure url="https://github.com/Morganxxx/ogma-clips-releases/releases/download/v0.4.3/Ogma-Clips-0.4.3.dmg" length="123393582" type="application/octet-stream" sparkle:edSignature="GjsSPSG2spRPdFEjJM39V6S2rF38ztmVWuIy8OtLKpzXpCmKCB0LH7TQRdu2IigLx/5b9v4ha433Q9o8rtbtCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: d6HH7OUN6MKEc/6daC2pcd73uItM4lsGgEpUFrBipOs2Y7ArBtLOvXS97Igu3zd/sQzoMX2EOP6QTpBJF3TtBw==
-length: 1877
+edSignature: qViHEuXgOYGB0HLINnS4gbm8j6V4wxx56XUCfalbLjRvcAsCbOEP2W/Kcd05QPMmQJjvlBeJPrpFaS+2iBAtDg==
+length: 1464
 -->
